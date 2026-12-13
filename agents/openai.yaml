@@ -1,0 +1,15 @@
+interface:
+  display_name: AI 年度纪念卡
+  short_description: 自动识别当前 AI，生成一张可截图的年度卡片，点开原尺寸展开 6 页动效报告
+  default_prompt: 使用 $ai-yearbook，自动识别当前 AI 环境，把我今年的对话做成一张高网感、方便截图分享的年度纪念卡。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - claude
+  - gemini
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
