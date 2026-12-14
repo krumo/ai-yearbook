@@ -1,5 +1,7 @@
 # AI Yearbook
 
+[简体中文](README.zh-CN.md)
+
 **Your year with ChatGPT, wrapped.**
 
 [**✨ Live Demo**](https://krumo.github.io/ai-yearbook/demo.html) · [**⬇️ Download ZIP**](https://github.com/krumo/ai-yearbook/archive/refs/heads/main.zip) · [**🚀 Quick Start**](#quick-start)
