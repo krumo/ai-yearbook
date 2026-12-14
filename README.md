@@ -2,7 +2,7 @@
 
 **Turn a year of AI chats into a shareable card and a six-scene story.**
 
-[**Try the live demo**](https://krumo.github.io/ai-yearbook/) · [Make your own in ChatGPT Work](#get-started-in-chatgpt-work)
+[**Try the live demo**](https://krumo.github.io/ai-yearbook/demo.html) · [Make your own in ChatGPT Work](#get-started-in-chatgpt-work)
 
 [![The same fictional ChatGPT yearbook in Night, Paper, and Color themes](examples/preview.png)](https://YOUR-USERNAME.github.io/ai-yearbook/)
 
